@@ -1,0 +1,15 @@
+# Compiled binaries and build outputs
+output/
+*.exe
+*.out
+*.app
+*.o
+*.obj
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
